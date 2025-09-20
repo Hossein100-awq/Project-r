@@ -1,0 +1,31 @@
+.div{
+    width: 200px;
+    height: 100px;
+    background-color: aquamarine;
+    animation: ani 0.8s ease-out 1s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes ani {
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
